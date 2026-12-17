@@ -7,6 +7,7 @@ name = "radioskysims-skymap"
 version = "0.1.0"
 description = "SkyMap do RadioSkySim: domínio (SkyMap/NSide), análise, geração, repositório HDF5 e providers (healpy/pysm/HIPS)."
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11,<=3.14"
 authors = [
   { name = "Luciano Barosi", email = "lbarosi@df.ufcg.edu.br" },
@@ -32,8 +33,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/barosil/RadioSkySim"
-"Bug Tracker" = "https://github.com/barosil/RadioSkySim/issues"
+Homepage = "https://github.com/BINGO-PB/radioskysims-skymap"
+"Bug Tracker" = "https://github.com/BINGO-PB/radioskysims-skymap/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/radioskysims_skymap"]
